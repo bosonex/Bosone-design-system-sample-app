@@ -146,8 +146,8 @@ class _ColorsPageState extends State<ColorsPage> {
           ResponsiveGrid(
             mobileColumns: 2,
             tabletColumns: 3,
-            desktopColumns: 5,
-            aspectRatio: 1.4,
+            desktopColumns: 4,
+            aspectRatio: 1.6,
             spacing: BosoneSpacing.space4,
             children: palette.map((colorSwatch) {
               return _buildColorSwatch(colorSwatch);
@@ -177,15 +177,15 @@ class _ColorsPageState extends State<ColorsPage> {
               ),
             ),
           ),
-          Expanded(
-            flex: 2,
-            child: Padding(
-              padding: EdgeInsets.all(BosoneSpacing.space3),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                children: [
-                  Text(
+          Container(
+            height: 70, // Fixed height to prevent overflow
+            padding: EdgeInsets.all(BosoneSpacing.space2),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                Flexible(
+                  child: Text(
                     colorSwatch.name,
                     style: BosoneTypography.labelSmall.copyWith(
                       fontWeight: FontWeight.w600,
@@ -193,16 +193,18 @@ class _ColorsPageState extends State<ColorsPage> {
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                   ),
-                  Text(
-                    colorSwatch.hexValue,
-                    style: BosoneTypography.caption.copyWith(
-                      color: BosoneColors.textSecondary,
-                    ),
+                ),
+                Text(
+                  colorSwatch.hexValue,
+                  style: BosoneTypography.caption.copyWith(
+                    color: BosoneColors.textSecondary,
                   ),
-                  if (_showAccessibilityInfo)
-                    _buildAccessibilityIndicator(colorSwatch),
-                ],
-              ),
+                ),
+                if (_showAccessibilityInfo)
+                  Flexible(
+                    child: _buildAccessibilityIndicator(colorSwatch),
+                  ),
+              ],
             ),
           ),
         ],
