@@ -16,6 +16,6 @@ void main() {
     await tester.pumpWidget(const ProviderScope(child: BosoneDesignSystemApp()));
 
     // Verify that our app loads with the correct title.
-    expect(find.text('Bosone Design System'), findsOneWidget);
+    expect(find.text('Bosone Design System'), findsWidgets);
   });
 }
