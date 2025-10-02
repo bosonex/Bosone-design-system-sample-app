@@ -37,14 +37,22 @@ class BosoneSpacing {
   static const double space80 = 320.0; // 20rem
   static const double space96 = 384.0; // 24rem
 
-  // ===== SEMANTIC SPACING =====
+  // ===== SEMANTIC SPACING (Updated to match your tokens) =====
   
-  // Component Internal Spacing
-  static const double componentPaddingXS = space2;   // 8px
-  static const double componentPaddingSM = space3;   // 12px
-  static const double componentPaddingMD = space4;   // 16px
-  static const double componentPaddingLG = space6;   // 24px
-  static const double componentPaddingXL = space8;   // 32px
+  // Your spacing tokens
+  static const double spacingXS = 4.0;   // Your xs spacing
+  static const double spacingSM = 8.0;   // Your sm spacing  
+  static const double spacingMD = 16.0;  // Your md spacing
+  static const double spacingLG = 24.0;  // Your lg spacing
+  static const double spacingXL = 32.0;  // Your xl spacing
+  static const double spacingXXL = 64.0; // Your xxl spacing
+  
+  // Component Internal Spacing (using your tokens)
+  static const double componentPaddingXS = spacingXS;   // 4px
+  static const double componentPaddingSM = spacingSM;   // 8px
+  static const double componentPaddingMD = spacingMD;   // 16px
+  static const double componentPaddingLG = spacingLG;   // 24px
+  static const double componentPaddingXL = spacingXL;   // 32px
 
   // Layout Spacing
   static const double layoutGapXS = space2;    // 8px

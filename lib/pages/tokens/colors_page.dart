@@ -145,9 +145,9 @@ class _ColorsPageState extends State<ColorsPage> {
           SizedBox(height: BosoneSpacing.space6),
           ResponsiveGrid(
             mobileColumns: 2,
-            tabletColumns: 4,
-            desktopColumns: 6,
-            aspectRatio: 1.2,
+            tabletColumns: 3,
+            desktopColumns: 5,
+            aspectRatio: 1.4,
             spacing: BosoneSpacing.space4,
             children: palette.map((colorSwatch) {
               return _buildColorSwatch(colorSwatch);

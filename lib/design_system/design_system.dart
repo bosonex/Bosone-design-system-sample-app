@@ -126,9 +126,30 @@ class BosoneTheme {
   static ThemeData get lightTheme {
     return ThemeData(
       useMaterial3: true,
-      colorScheme: ColorScheme.fromSeed(
-        seedColor: BosoneColors.primary500,
+      colorScheme: const ColorScheme(
         brightness: Brightness.light,
+        primary: Color(0xFF74AA9C), // Your primary color
+        onPrimary: Color(0xFFFFFFFF), // Your onPrimary color
+        secondary: Color(0xFF3977F3), // Your secondary color
+        onSecondary: Color(0xFFFFFFFF), // Your onSecondary color
+        background: Color(0xFFFFFFFF), // Your light background
+        onBackground: Color(0xFF1C1C1E), // Your light onBackground
+        surface: Color(0xFFF5F5F5), // Your light surface
+        onSurface: Color(0xFF1C1C1E), // Your light onSurface
+        error: Color(0xFFB3261E), // Your light error
+        onError: Color(0xFFFFFFFF), // Your light onError
+        // Additional required fields
+        tertiary: Color(0xFF74AA9C),
+        onTertiary: Color(0xFFFFFFFF),
+        surfaceVariant: Color(0xFFE0E0E0),
+        onSurfaceVariant: Color(0xFF1C1C1E),
+        outline: Color(0xFF8A8A8A),
+        outlineVariant: Color(0xFFBABABA),
+        inverseSurface: Color(0xFF2C2C2E),
+        onInverseSurface: Color(0xFFFFFFFF),
+        inversePrimary: Color(0xFF84BEB0),
+        shadow: Color(0x33000000),
+        scrim: Color(0xFF000000),
       ),
       textTheme: TextTheme(
         displayLarge: BosoneTypography.display1,
@@ -176,9 +197,30 @@ class BosoneTheme {
   static ThemeData get darkTheme {
     return ThemeData(
       useMaterial3: true,
-      colorScheme: ColorScheme.fromSeed(
-        seedColor: BosoneColors.primary500,
+      colorScheme: const ColorScheme(
         brightness: Brightness.dark,
+        primary: Color(0xFF74AA9C), // Your primary color
+        onPrimary: Color(0xFFFFFFFF), // Your onPrimary color
+        secondary: Color(0xFF3977F3), // Your secondary color
+        onSecondary: Color(0xFFFFFFFF), // Your onSecondary color
+        background: Color(0xFF121212), // Your dark background
+        onBackground: Color(0xFFE3E3E3), // Your dark onBackground
+        surface: Color(0xFF1E1E1E), // Your dark surface
+        onSurface: Color(0xFFE3E3E3), // Your dark onSurface
+        error: Color(0xFFCF6679), // Your dark error
+        onError: Color(0xFF000000), // Your dark onError
+        // Additional required fields
+        tertiary: Color(0xFF74AA9C),
+        onTertiary: Color(0xFFFFFFFF),
+        surfaceVariant: Color(0xFF303030),
+        onSurfaceVariant: Color(0xFFE3E3E3),
+        outline: Color(0xFF8A8A8A),
+        outlineVariant: Color(0xFF434343),
+        inverseSurface: Color(0xFFE3E3E3),
+        onInverseSurface: Color(0xFF1C1C1E),
+        inversePrimary: Color(0xFF84BEB0),
+        shadow: Color(0x80000000),
+        scrim: Color(0xFF000000),
       ),
       textTheme: TextTheme(
         displayLarge: BosoneTypography.display1,

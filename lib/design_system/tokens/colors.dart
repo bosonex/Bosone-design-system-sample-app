@@ -7,29 +7,29 @@ import 'package:flutter/material.dart';
 class BosoneColors {
   BosoneColors._();
 
-  // ===== PRIMARY COLORS =====
-  static const Color primary50 = Color(0xFFE8F4FD);
-  static const Color primary100 = Color(0xFFD1E9FB);
-  static const Color primary200 = Color(0xFFA3D3F7);
-  static const Color primary300 = Color(0xFF75BDF3);
-  static const Color primary400 = Color(0xFF47A7EF);
-  static const Color primary500 = Color(0xFF1991EB); // Main brand color
-  static const Color primary600 = Color(0xFF1474BC);
-  static const Color primary700 = Color(0xFF0F578D);
-  static const Color primary800 = Color(0xFF0A3A5E);
-  static const Color primary900 = Color(0xFF051D2F);
+  // ===== PRIMARY COLORS (Updated to match your tokens) =====
+  static const Color primary50 = Color(0xFFE8F5F2);
+  static const Color primary100 = Color(0xFFD1EBE5);
+  static const Color primary200 = Color(0xFFA3D7CB);
+  static const Color primary300 = Color(0xFF74AA9C); // Your primary color
+  static const Color primary400 = Color(0xFF5F9B8D);
+  static const Color primary500 = Color(0xFF74AA9C); // Main brand color - your primary
+  static const Color primary600 = Color(0xFF5D887C);
+  static const Color primary700 = Color(0xFF46665D);
+  static const Color primary800 = Color(0xFF2F443E);
+  static const Color primary900 = Color(0xFF17221F);
 
-  // ===== SECONDARY COLORS =====
-  static const Color secondary50 = Color(0xFFF0F9FF);
-  static const Color secondary100 = Color(0xFFE0F2FE);
-  static const Color secondary200 = Color(0xFFBAE6FD);
-  static const Color secondary300 = Color(0xFF7DD3FC);
-  static const Color secondary400 = Color(0xFF38BDF8);
-  static const Color secondary500 = Color(0xFF0EA5E9);
-  static const Color secondary600 = Color(0xFF0284C7);
-  static const Color secondary700 = Color(0xFF0369A1);
-  static const Color secondary800 = Color(0xFF075985);
-  static const Color secondary900 = Color(0xFF0C4A6E);
+  // ===== SECONDARY COLORS (Updated to match your tokens) =====
+  static const Color secondary50 = Color(0xFFEBF2FF);
+  static const Color secondary100 = Color(0xFFD7E5FF);
+  static const Color secondary200 = Color(0xFFAFCBFF);
+  static const Color secondary300 = Color(0xFF87B1FF);
+  static const Color secondary400 = Color(0xFF5F97FF);
+  static const Color secondary500 = Color(0xFF3977F3); // Your secondary color
+  static const Color secondary600 = Color(0xFF2D5FC2);
+  static const Color secondary700 = Color(0xFF224791);
+  static const Color secondary800 = Color(0xFF162F61);
+  static const Color secondary900 = Color(0xFF0B1730);
 
   // ===== NEUTRAL COLORS =====
   static const Color neutral0 = Color(0xFFFFFFFF);
@@ -69,17 +69,20 @@ class BosoneColors {
   static const Color warning800 = Color(0xFF92400E);
   static const Color warning900 = Color(0xFF78350F);
 
-  // ===== ERROR COLORS =====
+  // ===== ERROR COLORS (Updated to match your tokens) =====
   static const Color error50 = Color(0xFFFEF2F2);
   static const Color error100 = Color(0xFFFEE2E2);
   static const Color error200 = Color(0xFFFECACA);
   static const Color error300 = Color(0xFFFCA5A5);
   static const Color error400 = Color(0xFFF87171);
-  static const Color error500 = Color(0xFFEF4444);
+  static const Color error500 = Color(0xFFB3261E); // Your light error color
   static const Color error600 = Color(0xFFDC2626);
   static const Color error700 = Color(0xFFB91C1C);
   static const Color error800 = Color(0xFF991B1B);
   static const Color error900 = Color(0xFF7F1D1D);
+  
+  // Dark theme error
+  static const Color errorDark = Color(0xFFCF6679); // Your dark error color
 
   // ===== INFO COLORS =====
   static const Color info50 = Color(0xFFEFF6FF);
@@ -93,10 +96,22 @@ class BosoneColors {
   static const Color info800 = Color(0xFF1E40AF);
   static const Color info900 = Color(0xFF1E3A8A);
 
-  // ===== SEMANTIC COLOR MAPPINGS =====
+  // ===== SEMANTIC COLOR MAPPINGS (Updated to match your tokens) =====
   
-  // Text Colors
-  static const Color textPrimary = neutral900;
+  // Light Theme Colors
+  static const Color lightBackground = Color(0xFFFFFFFF); // Your light background
+  static const Color lightOnBackground = Color(0xFF1C1C1E); // Your light onBackground
+  static const Color lightSurface = Color(0xFFF5F5F5); // Your light surface
+  static const Color lightOnSurface = Color(0xFF1C1C1E); // Your light onSurface
+  
+  // Dark Theme Colors
+  static const Color darkBackground = Color(0xFF121212); // Your dark background
+  static const Color darkOnBackground = Color(0xFFE3E3E3); // Your dark onBackground
+  static const Color darkSurface = Color(0xFF1E1E1E); // Your dark surface
+  static const Color darkOnSurface = Color(0xFFE3E3E3); // Your dark onSurface
+  
+  // Text Colors (Light Theme)
+  static const Color textPrimary = lightOnBackground;
   static const Color textSecondary = neutral600;
   static const Color textTertiary = neutral500;
   static const Color textDisabled = neutral400;
@@ -104,9 +119,9 @@ class BosoneColors {
   static const Color textOnPrimary = neutral0;
   static const Color textOnSecondary = neutral0;
   
-  // Background Colors
-  static const Color backgroundPrimary = neutral0;
-  static const Color backgroundSecondary = neutral50;
+  // Background Colors (Light Theme)
+  static const Color backgroundPrimary = lightBackground;
+  static const Color backgroundSecondary = lightSurface;
   static const Color backgroundTertiary = neutral100;
   static const Color backgroundDisabled = neutral200;
   static const Color backgroundOverlay = Color(0x80000000);
@@ -119,10 +134,10 @@ class BosoneColors {
   static const Color borderSuccess = success500;
   static const Color borderWarning = warning500;
   
-  // Surface Colors
-  static const Color surfacePrimary = neutral0;
-  static const Color surfaceSecondary = neutral50;
-  static const Color surfaceElevated = neutral0;
+  // Surface Colors (Light Theme)
+  static const Color surfacePrimary = lightBackground;
+  static const Color surfaceSecondary = lightSurface;
+  static const Color surfaceElevated = lightBackground;
   static const Color surfaceInverse = neutral900;
 
   // ===== COLOR PALETTES FOR SHOWCASE =====

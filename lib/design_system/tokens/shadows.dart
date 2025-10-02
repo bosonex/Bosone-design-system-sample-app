@@ -13,36 +13,52 @@ class BosoneShadows {
   static const Color shadowColorLight = Color(0x0D000000); // 5% black
   static const Color shadowColorDark = Color(0x33000000); // 20% black
 
-  // ===== ELEVATION SHADOWS =====
+  // ===== ELEVATION SHADOWS (Updated to match your tokens) =====
   
   /// No shadow - for flat elements
   static const List<BoxShadow> none = [];
 
-  /// Subtle shadow - for slightly elevated elements like cards
-  static const List<BoxShadow> xs = [
+  /// Level 1 shadow - matches your level1 token
+  static const List<BoxShadow> level1Light = [
     BoxShadow(
-      color: shadowColor,
+      color: Color(0x33000000), // rgba(0,0,0,0.20)
       offset: Offset(0, 1),
       blurRadius: 2,
       spreadRadius: 0,
     ),
   ];
 
-  /// Small shadow - for buttons and small components
-  static const List<BoxShadow> sm = [
+  static const List<BoxShadow> level1Dark = [
     BoxShadow(
-      color: shadowColor,
-      offset: Offset(0, 1),
-      blurRadius: 3,
-      spreadRadius: 0,
-    ),
-    BoxShadow(
-      color: shadowColorLight,
+      color: Color(0x80000000), // rgba(0,0,0,0.50)
       offset: Offset(0, 1),
       blurRadius: 2,
       spreadRadius: 0,
     ),
   ];
+
+  /// Level 2 shadow - matches your level2 token
+  static const List<BoxShadow> level2Light = [
+    BoxShadow(
+      color: Color(0x2E000000), // rgba(0,0,0,0.18)
+      offset: Offset(0, 3),
+      blurRadius: 6,
+      spreadRadius: 0,
+    ),
+  ];
+
+  static const List<BoxShadow> level2Dark = [
+    BoxShadow(
+      color: Color(0x73000000), // rgba(0,0,0,0.45)
+      offset: Offset(0, 3),
+      blurRadius: 6,
+      spreadRadius: 0,
+    ),
+  ];
+
+  /// Legacy shadows for compatibility
+  static const List<BoxShadow> xs = level1Light;
+  static const List<BoxShadow> sm = level2Light;
 
   /// Medium shadow - for cards and panels
   static const List<BoxShadow> md = [

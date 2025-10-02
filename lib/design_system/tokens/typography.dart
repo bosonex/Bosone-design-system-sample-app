@@ -8,10 +8,10 @@ import 'package:google_fonts/google_fonts.dart';
 class BosoneTypography {
   BosoneTypography._();
 
-  // ===== FONT FAMILIES =====
-  static const String primaryFontFamily = 'Inter';
+  // ===== FONT FAMILIES (Updated to match your tokens) =====
+  static const String primaryFontFamily = 'Mitr'; // Your primary font
   static const String secondaryFontFamily = 'Roboto Mono';
-  static const String displayFontFamily = 'Poppins';
+  static const String displayFontFamily = 'Mitr'; // Using Mitr for display as well
 
   // ===== FONT WEIGHTS =====
   static const FontWeight thin = FontWeight.w100;
@@ -59,130 +59,130 @@ class BosoneTypography {
   static const double letterSpacingWider = 0.05;
   static const double letterSpacingWidest = 0.1;
 
-  // ===== TEXT STYLES =====
+  // ===== TEXT STYLES (Updated to match your tokens) =====
   
-  // Display Styles (for large headings and hero text)
-  static TextStyle get display1 => GoogleFonts.poppins(
-    fontSize: fontSize72,
-    fontWeight: bold,
+  // Display Styles (using Mitr font and your exact sizes)
+  static TextStyle get display1 => GoogleFonts.mitr(
+    fontSize: 57, // Your displayLarge fontSize
+    fontWeight: regular, // Your displayLarge fontWeight (400)
     height: lineHeight1_2,
-    letterSpacing: letterSpacingTight,
+    letterSpacing: letterSpacingNormal,
   );
 
-  static TextStyle get display2 => GoogleFonts.poppins(
-    fontSize: fontSize64,
-    fontWeight: bold,
+  static TextStyle get display2 => GoogleFonts.mitr(
+    fontSize: 45, // Your displayMedium fontSize
+    fontWeight: regular, // Your displayMedium fontWeight (400)
     height: lineHeight1_2,
-    letterSpacing: letterSpacingTight,
+    letterSpacing: letterSpacingNormal,
   );
 
-  static TextStyle get display3 => GoogleFonts.poppins(
-    fontSize: fontSize56,
-    fontWeight: bold,
+  static TextStyle get display3 => GoogleFonts.mitr(
+    fontSize: 36, // Your displaySmall fontSize
+    fontWeight: regular, // Your displaySmall fontWeight (400)
     height: lineHeight1_25,
-    letterSpacing: letterSpacingTight,
+    letterSpacing: letterSpacingNormal,
   );
 
-  // Heading Styles
-  static TextStyle get heading1 => GoogleFonts.poppins(
-    fontSize: fontSize48,
-    fontWeight: bold,
+  // Heading Styles (using Mitr font and your exact sizes)
+  static TextStyle get heading1 => GoogleFonts.mitr(
+    fontSize: 32, // Your headlineLarge fontSize
+    fontWeight: regular, // Your headlineLarge fontWeight (400)
     height: lineHeight1_25,
-    letterSpacing: letterSpacingTight,
+    letterSpacing: letterSpacingNormal,
   );
 
-  static TextStyle get heading2 => GoogleFonts.poppins(
-    fontSize: fontSize40,
-    fontWeight: bold,
-    height: lineHeight1_3,
-    letterSpacing: letterSpacingTight,
-  );
-
-  static TextStyle get heading3 => GoogleFonts.poppins(
-    fontSize: fontSize36,
-    fontWeight: semiBold,
+  static TextStyle get heading2 => GoogleFonts.mitr(
+    fontSize: 28, // Your headlineMedium fontSize
+    fontWeight: regular, // Your headlineMedium fontWeight (400)
     height: lineHeight1_3,
     letterSpacing: letterSpacingNormal,
   );
 
-  static TextStyle get heading4 => GoogleFonts.poppins(
-    fontSize: fontSize32,
-    fontWeight: semiBold,
+  static TextStyle get heading3 => GoogleFonts.mitr(
+    fontSize: 24, // Your headlineSmall fontSize
+    fontWeight: regular, // Your headlineSmall fontWeight (400)
+    height: lineHeight1_3,
+    letterSpacing: letterSpacingNormal,
+  );
+
+  static TextStyle get heading4 => GoogleFonts.mitr(
+    fontSize: 22, // Your titleLarge fontSize
+    fontWeight: regular, // Your titleLarge fontWeight (400)
     height: lineHeight1_4,
     letterSpacing: letterSpacingNormal,
   );
 
-  static TextStyle get heading5 => GoogleFonts.poppins(
-    fontSize: fontSize28,
-    fontWeight: semiBold,
+  static TextStyle get heading5 => GoogleFonts.mitr(
+    fontSize: 16, // Your titleMedium fontSize
+    fontWeight: medium, // Your titleMedium fontWeight (500)
     height: lineHeight1_4,
     letterSpacing: letterSpacingNormal,
   );
 
-  static TextStyle get heading6 => GoogleFonts.poppins(
-    fontSize: fontSize24,
-    fontWeight: semiBold,
+  static TextStyle get heading6 => GoogleFonts.mitr(
+    fontSize: 14, // Your titleSmall fontSize
+    fontWeight: medium, // Your titleSmall fontWeight (500)
     height: lineHeight1_4,
     letterSpacing: letterSpacingNormal,
   );
 
-  // Subtitle Styles
-  static TextStyle get subtitle1 => GoogleFonts.inter(
-    fontSize: fontSize20,
-    fontWeight: medium,
-    height: lineHeight1_5,
-    letterSpacing: letterSpacingNormal,
-  );
-
-  static TextStyle get subtitle2 => GoogleFonts.inter(
-    fontSize: fontSize18,
-    fontWeight: medium,
-    height: lineHeight1_5,
-    letterSpacing: letterSpacingNormal,
-  );
-
-  // Body Text Styles
-  static TextStyle get bodyLarge => GoogleFonts.inter(
-    fontSize: fontSize18,
-    fontWeight: regular,
+  // Body Text Styles (using Mitr font and your exact sizes)
+  static TextStyle get bodyLarge => GoogleFonts.mitr(
+    fontSize: 16, // Your bodyLarge fontSize
+    fontWeight: regular, // Your bodyLarge fontWeight (400)
     height: lineHeight1_6,
     letterSpacing: letterSpacingNormal,
   );
 
-  static TextStyle get bodyMedium => GoogleFonts.inter(
-    fontSize: fontSize16,
-    fontWeight: regular,
+  static TextStyle get bodyMedium => GoogleFonts.mitr(
+    fontSize: 14, // Your bodyMedium fontSize
+    fontWeight: regular, // Your bodyMedium fontWeight (400)
     height: lineHeight1_6,
     letterSpacing: letterSpacingNormal,
   );
 
-  static TextStyle get bodySmall => GoogleFonts.inter(
-    fontSize: fontSize14,
-    fontWeight: regular,
+  static TextStyle get bodySmall => GoogleFonts.mitr(
+    fontSize: 12, // Your bodySmall fontSize
+    fontWeight: regular, // Your bodySmall fontWeight (400)
     height: lineHeight1_5,
     letterSpacing: letterSpacingNormal,
   );
 
-  // Label Styles
-  static TextStyle get labelLarge => GoogleFonts.inter(
-    fontSize: fontSize16,
-    fontWeight: medium,
+  // Label Styles (using Mitr font and your exact sizes)
+  static TextStyle get labelLarge => GoogleFonts.mitr(
+    fontSize: 14, // Your labelLarge fontSize
+    fontWeight: medium, // Your labelLarge fontWeight (500)
     height: lineHeight1_4,
-    letterSpacing: letterSpacingWide,
+    letterSpacing: letterSpacingNormal,
   );
 
-  static TextStyle get labelMedium => GoogleFonts.inter(
-    fontSize: fontSize14,
-    fontWeight: medium,
+  static TextStyle get labelMedium => GoogleFonts.mitr(
+    fontSize: 12, // Your labelMedium fontSize
+    fontWeight: medium, // Your labelMedium fontWeight (500)
     height: lineHeight1_4,
-    letterSpacing: letterSpacingWide,
+    letterSpacing: letterSpacingNormal,
   );
 
-  static TextStyle get labelSmall => GoogleFonts.inter(
-    fontSize: fontSize12,
-    fontWeight: medium,
+  static TextStyle get labelSmall => GoogleFonts.mitr(
+    fontSize: 11, // Your labelSmall fontSize
+    fontWeight: medium, // Your labelSmall fontWeight (500)
     height: lineHeight1_4,
-    letterSpacing: letterSpacingWide,
+    letterSpacing: letterSpacingNormal,
+  );
+
+  // Subtitle Styles (for compatibility)
+  static TextStyle get subtitle1 => GoogleFonts.mitr(
+    fontSize: 16,
+    fontWeight: medium,
+    height: lineHeight1_5,
+    letterSpacing: letterSpacingNormal,
+  );
+
+  static TextStyle get subtitle2 => GoogleFonts.mitr(
+    fontSize: 14,
+    fontWeight: medium,
+    height: lineHeight1_5,
+    letterSpacing: letterSpacingNormal,
   );
 
   // Caption and Overline

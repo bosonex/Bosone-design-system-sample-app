@@ -7,16 +7,21 @@ import 'package:flutter/material.dart';
 class BosoneBorderRadius {
   BosoneBorderRadius._();
 
-  // ===== BASE BORDER RADIUS VALUES =====
+  // ===== BASE BORDER RADIUS VALUES (Updated to match your tokens) =====
   static const double none = 0.0;
   static const double xs = 2.0;
-  static const double sm = 4.0;
-  static const double md = 6.0;
-  static const double lg = 8.0;
+  static const double sm = 4.0;  // Your small radius
+  static const double md = 8.0;  // Your medium radius
+  static const double lg = 16.0; // Your large radius
   static const double xl = 12.0;
   static const double xxl = 16.0;
   static const double xxxl = 20.0;
   static const double full = 9999.0; // Fully rounded
+  
+  // Your specific radius tokens
+  static const double radiusSmall = 4.0;   // Your small radius
+  static const double radiusMedium = 8.0;  // Your medium radius
+  static const double radiusLarge = 16.0;  // Your large radius
 
   // ===== BORDER RADIUS OBJECTS =====
   
