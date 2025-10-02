@@ -7,6 +7,7 @@ import 'design_system/design_system.dart';
 import 'pages/home_page.dart';
 import 'pages/tokens/colors_page.dart';
 import 'pages/tokens/typography_page.dart';
+import 'pages/tokens/tokens_showcase_page.dart';
 import 'pages/components/buttons_page.dart';
 
 void main() {
@@ -60,6 +61,10 @@ final GoRouter _router = GoRouter(
         GoRoute(
           path: '/tokens/typography',
           builder: (context, state) => const TypographyPage(),
+        ),
+        GoRoute(
+          path: '/tokens/showcase',
+          builder: (context, state) => const TokensShowcasePage(),
         ),
         GoRoute(
           path: '/components/buttons',
@@ -184,6 +189,7 @@ class _AppShellState extends State<AppShell> {
         ]),
         SizedBox(height: BosoneSpacing.space6),
         _buildNavigationSection('Design Tokens', [
+          _NavigationItem('Tokens Showcase', '/tokens/showcase', Icons.dashboard),
           _NavigationItem('Colors', '/tokens/colors', Icons.palette),
           _NavigationItem('Typography', '/tokens/typography', Icons.text_fields),
           _NavigationItem('Spacing', '/tokens/spacing', Icons.space_bar),

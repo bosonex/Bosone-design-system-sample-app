@@ -11,9 +11,13 @@ export 'tokens/tokens.dart';
 // Export components
 export 'components/components.dart';
 
+// Export theme extension
+export 'theme_extension.dart';
+
 // Import for internal use
 import 'tokens/tokens.dart';
 import 'components/components.dart';
+import 'theme_extension.dart';
 
 /// Design System Information
 class BosoneDesignSystem {
@@ -190,6 +194,9 @@ class BosoneTheme {
           vertical: BosoneSpacing.componentPaddingSM,
         ),
       ),
+      extensions: const [
+        BosoneTokens.light,
+      ],
     );
   }
 
@@ -261,6 +268,9 @@ class BosoneTheme {
           vertical: BosoneSpacing.componentPaddingSM,
         ),
       ),
+      extensions: const [
+        BosoneTokens.dark,
+      ],
     );
   }
 }
